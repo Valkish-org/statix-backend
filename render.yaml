@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: statix-backend
+    env: node
+    buildCommand: npm install && pip install yt-dlp
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20.11.0
+      - key: PYTHON_VERSION
+        value: 3.12
+```
+
+5. Enregistrez
+
+#### 2.2 Créer un fichier `Aptfile`
+
+1. Créez un nouveau fichier texte
+2. Nommez-le **`Aptfile`** (sans extension)
+3. Ouvrez-le avec Bloc-notes
+4. Écrivez juste :
+```
+ffmpeg
